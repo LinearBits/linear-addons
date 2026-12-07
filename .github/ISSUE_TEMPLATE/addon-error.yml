@@ -1,0 +1,38 @@
+name: Add-on data error
+description: Report a mistake in a label template, localization rule, or ERP industry starter pack.
+title: "[Add-on] "
+labels: [addon-data]
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Add-on
+      description: Which add-on contains the issue?
+      options:
+        - Label Templates (@linearbits/label-templates)
+        - Egypt Localization (@linearbits/locale-egypt)
+        - ERP Industry Starter Packs (@linearbits/industry-packs)
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Affected ID or code
+      description: Template ID, account code, tax rule code, payroll bracket, or starter pack/bundle ID.
+      placeholder: e.g. shelf-classic, 2200, pack.retail
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does it define now?
+      description: Quote the current values or describe the rendered defect.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: Provide the expected change and supporting reference.
+    validations:
+      required: true
