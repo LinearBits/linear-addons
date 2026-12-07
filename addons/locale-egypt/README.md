@@ -5,13 +5,13 @@
 **The bilingual Arabic/English chart of accounts, posting accounts, VAT zone and payroll income-tax brackets the LinearBits ERP gives every new Egyptian company, in EGP.**
 
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-2563eb)](LICENSE)
-[![Version 1.0.1](https://img.shields.io/badge/version-1.0.1-0f766e)](package.json)
+[![Version 1.0.2](https://img.shields.io/badge/version-1.0.2-0f766e)](package.json)
 ![61 accounts](https://img.shields.io/badge/accounts-61-0ea5e9)
 ![44 posting accounts](https://img.shields.io/badge/posting%20accounts-44-f59e0b)
 ![1 VAT rule](https://img.shields.io/badge/VAT%20rules-1-7c3aed)
 ![7 payroll brackets](https://img.shields.io/badge/payroll%20brackets-7-16a34a)
 
-[What's inside](#whats-inside) · [How it reaches the ERP](#how-it-reaches-the-erp) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Needs review](#needs-review) · [Contributing](CONTRIBUTING.md)
+[What's inside](#whats-inside) · [How it reaches the ERP](#how-it-reaches-the-erp) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Needs review](#needs-review) · [Contributing](../../CONTRIBUTING.md)
 
 </div>
 
@@ -84,6 +84,7 @@ npm run pages:build -w @linearbits/locale-egypt
 | `src/types.ts` | The types of the pack. |
 | `src/index.ts` | The pack, as `locale`. |
 | `scripts/build-locale.mjs` | Writes `dist/locale.json`. |
+| `scripts/build-pages.mjs` | Builds the static catalog preview in `preview/index.html`. |
 | `test/` | The pack's rules, and what they are checked against: the posting engine's requirements, and an Egyptian company's books from the ERP seed data (`test/fixtures/erp-seed-egypt.json`). |
 
 ## Quality checks
@@ -109,7 +110,7 @@ An accountant should confirm these before the pack is relied on for a company's 
 
 ## Contributing
 
-Corrections and improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), and use the **Data error** issue template to report a mistake. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](SECURITY.md).
+Corrections and improvements are welcome. Read [CONTRIBUTING.md](../../CONTRIBUTING.md), and use the **Add-on data error** issue template to report a mistake. Everyone taking part follows the [Code of Conduct](../../CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](../../SECURITY.md).
 
 ## License
 

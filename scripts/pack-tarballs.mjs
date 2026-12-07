@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { parseArgs } from 'node:util';
-import { MONOREPO_ROOT, discoverAddons } from './lib/cli-helpers.mjs';
+import { MONOREPO_ROOT, discoverAddons } from './lib/addons.mjs';
 
 const { values } = parseArgs({
   options: {

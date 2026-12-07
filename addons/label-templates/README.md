@@ -5,12 +5,12 @@
 **The built-in price tags, shelf labels, promo signs, hang tags and retail ads of PriceTag Studio, with the label schema and element factories they are written in.**
 
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-2563eb)](LICENSE)
-[![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-0f766e)](package.json)
+[![Version 1.1.1](https://img.shields.io/badge/version-1.1.1-0f766e)](package.json)
 ![255 templates](https://img.shields.io/badge/templates-255-0ea5e9)
 ![560 themes](https://img.shields.io/badge/themes-560-f59e0b)
 ![74 right-to-left designs](https://img.shields.io/badge/right--to--left-74-7c3aed)
 
-[Why](#why-this-package) · [What's inside](#whats-inside) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Authoring](#authoring) · [Contributing](CONTRIBUTING.md)
+[Why](#why-this-package) · [What's inside](#whats-inside) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Authoring](#authoring) · [Contributing](../../CONTRIBUTING.md)
 
 </div>
 
@@ -124,7 +124,7 @@ Run `npm test` and open the gallery after every change.
 
 ## Contributing
 
-Corrections and new designs are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), and use the **Template problem** issue template to report a design that prints wrong. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](SECURITY.md).
+Corrections and new designs are welcome. Read [CONTRIBUTING.md](../../CONTRIBUTING.md), and use the **Add-on data error** issue template to report a design that prints wrong. Everyone taking part follows the [Code of Conduct](../../CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](../../SECURITY.md).
 
 ## License
 

@@ -5,11 +5,11 @@
 **The apps a retail shop, a café or a wholesaler needs in the LinearBits ERP, with the receipt templates, business rules and workflows that get each one trading.**
 
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-2563eb)](LICENSE)
-[![Version 1.0.1](https://img.shields.io/badge/version-1.0.1-0f766e)](package.json)
+[![Version 1.0.2](https://img.shields.io/badge/version-1.0.2-0f766e)](package.json)
 ![3 packs](https://img.shields.io/badge/packs-3-0ea5e9)
 ![7 bundles](https://img.shields.io/badge/bundles-7-f59e0b)
 
-[What's inside](#whats-inside) · [Applying a pack](#applying-a-pack) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Not supported yet](#not-supported-yet) · [Contributing](CONTRIBUTING.md)
+[What's inside](#whats-inside) · [Applying a pack](#applying-a-pack) · [Use it](#use-it) · [Run it locally](#run-it-locally) · [Not supported yet](#not-supported-yet) · [Contributing](../../CONTRIBUTING.md)
 
 </div>
 
@@ -90,6 +90,7 @@ npm run pages:build -w @linearbits/industry-packs
 | `src/types.ts` | The types of the catalog. |
 | `src/index.ts` | The catalog, as `catalog`. |
 | `scripts/build-packs.mjs` | Writes `dist/packs.json`. |
+| `scripts/build-pages.mjs` | Builds the static catalog preview in `preview/index.html`. |
 | `test/` | The catalog's rules, the ERP apps, templates and receipt fields they are checked against, and the reviewed catalog `dist/packs.json` must match (`test/fixtures/catalog-snapshot.json`). |
 
 ## Quality checks
@@ -116,7 +117,7 @@ The packs' first outline named these bundles. The ERP cannot create them today, 
 
 ## Contributing
 
-Corrections and improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), and use the **Pack error** issue template to report a mistake. Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](SECURITY.md).
+Corrections and improvements are welcome. Read [CONTRIBUTING.md](../../CONTRIBUTING.md), and use the **Add-on data error** issue template to report a mistake. Everyone taking part follows the [Code of Conduct](../../CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](../../SECURITY.md).
 
 ## License
 

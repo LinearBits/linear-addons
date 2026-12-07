@@ -6,7 +6,7 @@
 
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-2563eb)](LICENSE)
 ![3 add-ons](https://img.shields.io/badge/add--ons-3-0ea5e9)
-![Node 24.19+](https://img.shields.io/badge/node-%3E%3D24.19.0-16a5e9)
+![Node 24.19+](https://img.shields.io/badge/node-%3E%3D24.19.0-16a34a)
 
 [Add-ons](#add-ons) · [Quick Start](#quick-start) · [Workspace Commands](#workspace-commands) · [Repository Architecture](#repository-architecture) · [Contributing](CONTRIBUTING.md)
 
@@ -51,7 +51,7 @@ Run commands across the whole monorepo from the root, or scope any command to on
 | `npm run arch` | Enforces package metadata, `linearbits.kind = "addon"`, version parity (`package.json`, `package-lock.json`, `src/addon.ts`), `LICENSE` parity, zero cross-add-on imports, and zero circular imports (`scripts/check-arch.mjs`). |
 | `npm run typecheck` | Runs `tsc --noEmit` across every add-on workspace. |
 | `npm run build` | Compiles TypeScript declarations/ESM outputs and emits compiled JSON artifacts (`dist/locale.json`, `dist/packs.json`). |
-| `npm test` | Runs every add-on's test suite (`node --test`). |
+| `npm test` | Runs every add-on's test suite (`node --test`) plus the root monorepo tooling & `@linearbits/sdk/addon` contract tests (`npm run test:monorepo`). |
 | `npm run pages:build` | Builds every add-on's static `preview/` site plus the unified hub at `preview/index.html`. |
 | `npm run preview` | Builds and serves the unified preview hub locally at `http://127.0.0.1:4173/`. |
 | `npm run pack:tarballs` | Builds and packs all `@linearbits/*.tgz` add-on tarballs (pass `-- --out <dir>` to customize output, used by `linear-bits`'s `npm run workspace:sync`). |
@@ -76,10 +76,16 @@ linear-addons/
 │   └── locale-egypt/     # @linearbits/locale-egypt (Egypt bilingual CoA, VAT & payroll)
 ├── dev-packs/            # Vendored @linearbits/sdk & @linearbits/design tarballs
 ├── scripts/
-│   ├── lib/cli-helpers.mjs
+│   ├── lib/
+│   │   ├── addons.mjs
+│   │   ├── arch-checks.mjs
+│   │   ├── import-graph.mjs
+│   │   └── preview-html.mjs
 │   ├── check-arch.mjs
 │   ├── pack-tarballs.mjs
 │   └── preview-hub.mjs
+├── test/
+│   └── monorepo.test.mjs
 └── tsconfig.base.json
 ```
 
